@@ -1,15 +1,125 @@
 {
-  "generatedAt": "2026-12-05T12:01:24.510Z",
+  "generatedAt": "2026-12-06T12:01:08.055Z",
   "videos": [
     {
-      "id": "abbgQWjnZaE",
-      "title": "Why Does This Kitten Walk Like That? Rescuing Benito!",
-      "channel": "Kitten Lady",
-      "durationSeconds": 905,
+      "id": "48IKQCF7eYY",
+      "title": "甘えに来たら弟が先になでなでされてたときの兄猫の反応が…",
+      "channel": "Mochimaru",
+      "durationSeconds": 87,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-06T11:01:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/48IKQCF7eYY/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "PmyydsNUg7Y",
+      "title": "カステラ本家 福砂屋 フクサヤコスモスキューブ　261206　 #cat #フクサヤコスモスキューブ #cute　 #三毛猫 #猫のいる暮らし #ねこ #カステラ本家 #kitten　#のせ猫",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 11,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-06T11:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/PmyydsNUg7Y/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "eDCFEPqQdfg",
+      "title": "2026-12-05 Micro: Warren's Acrobatic Adventure & Connie On Patrol",
+      "channel": "Kitten Academy",
+      "durationSeconds": 271,
       "bucket": "long",
       "orientation": "landscape",
-      "publishedAt": "2026-12-05T12:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/abbgQWjnZaE/hqdefault.jpg",
+      "publishedAt": "2026-12-06T10:57:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/eDCFEPqQdfg/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "p9hfY5mz0xQ",
+      "title": "さばじろう腕枕のちゃちゃ　261206",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 60,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-06T07:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/p9hfY5mz0xQ/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "cqxQjZXMiuk",
+      "title": "伝説のから揚げ粉 浓旨しょうゆ味　261206　 #cat #伝説のから揚げ粉 浓旨しょうゆ味　#cute　 #猫 #猫のいる暮らし #ねこ #kitten #のせ猫",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 21,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-06T04:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/cqxQjZXMiuk/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "gh3db4uCtEA",
+      "title": "The art of the steal, blanket steal that is! Starring Siris & Pip! Dec 4th, 2026",
+      "channel": "TinyKittens HQ",
+      "durationSeconds": 192,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-06T01:54:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/gh3db4uCtEA/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "Ei1Uf7yQ9fw",
+      "title": "ぼーをぺろぺろしらたまとうずまき　261206",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 160,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-06T01:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ei1Uf7yQ9fw/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "QTzw1ahWMtc",
+      "title": "Sea Lions at Houston Zoo",
+      "channel": "Houston Zoo",
+      "durationSeconds": 48,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-05T22:50:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/QTzw1ahWMtc/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "nJJd8XAeSpE",
+      "title": "カマンベールチーズブレッド　261206　 #cat #のせ猫 #cute　 #猫 #猫のいる暮らし #ねこ　 #kitten　 #カマンベールチーズブレッド",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 21,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-05T22:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/nJJd8XAeSpE/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "GRJrH0-18c8",
+      "title": "きたろう　りんご　のせ猫　261206",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 143,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-05T20:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/GRJrH0-18c8/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "ChX_5TviKL8",
+      "title": "ちろおかお　261205",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 184,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-05T13:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/ChX_5TviKL8/hqdefault.jpg",
       "score": 0
     },
     {
@@ -189,39 +299,6 @@
       "score": 0
     },
     {
-      "id": "Phi5lGx2ywc",
-      "title": "ぼー枕のしらたま　261204",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 174,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-04T07:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/Phi5lGx2ywc/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "kNrBZKU46Vk",
-      "title": "とろけるカレーレトルト 中辛　261204　 #cat #とろけるカレーレトルト #cute　 #猫のいる暮らし　 #ねこ　 #三毛猫 #kitten #のせ猫",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 21,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-04T04:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/kNrBZKU46Vk/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "hbv3YXgZT18",
-      "title": "あそぶちゃちゃ　261204",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 153,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-04T01:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/hbv3YXgZT18/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "7JVdEFp999c",
       "title": "The Most Expressive Cat Face!",
       "channel": "Cole and Marmalade",
@@ -233,17 +310,6 @@
       "score": 0
     },
     {
-      "id": "NKSes8Tw3oM",
-      "title": "こねこのあしあと（ばにゃにゃ味）　261204　 #cat #こねこのあしあと（ばにゃにゃ味） #cute　 #猫のいる暮らし #ねこ #猫 #kitten #のせ猫",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 21,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-03T22:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/NKSes8Tw3oM/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "qUJvxUO0Ilk",
       "title": "Tater's tiny paws have stolen our hearts! 🐾🥰",
       "channel": "TinyKittens HQ",
@@ -252,17 +318,6 @@
       "orientation": "portrait",
       "publishedAt": "2026-12-03T20:31:45Z",
       "thumbnail": "https://i.ytimg.com/vi/qUJvxUO0Ilk/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "ux1iSaPBeS8",
-      "title": "ときりんご　のせ猫 　261204",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 165,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-03T20:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ux1iSaPBeS8/hqdefault.jpg",
       "score": 0
     },
     {
@@ -288,39 +343,6 @@
       "score": 0
     },
     {
-      "id": "2QOdlzuy6a8",
-      "title": "汁なし鴨だしうどん　261201　 #cat #kitten #cute　 #のせ猫　 #ねこ　 #猫　 #kitty　 #汁なし鴨だしうどん",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 21,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-03T11:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/2QOdlzuy6a8/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "JQI3apw9eb0",
-      "title": "ごつ盛り きつねうどん　のせたねこたち　261203",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 124,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-03T07:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/JQI3apw9eb0/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "Uwd7OF-4HUA",
-      "title": "プレミアム熟カレー 甘口　261203　 #cat 　 #kitten #cute　 #ねこ　 #のせ猫　 #kitty　 #プレミアム熟カレー",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 21,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-03T04:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/Uwd7OF-4HUA/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "sta7nk7EtvM",
       "title": "University of Houston Ring Guarding Ceremony at  Houston Zoo",
       "channel": "Houston Zoo",
@@ -340,17 +362,6 @@
       "orientation": "landscape",
       "publishedAt": "2026-12-02T21:55:14Z",
       "thumbnail": "https://i.ytimg.com/vi/cqxaHiGVAtk/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "DJci2rL-Tc0",
-      "title": "Team Fiona Forever - A Celebration of Life Saturday 12/5/26 at 11AM (Memorial Ceremony Livestream)",
-      "channel": "The Cincinnati Zoo & Botanical Garden",
-      "durationSeconds": 0,
-      "bucket": "short",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-02T19:34:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/DJci2rL-Tc0/hqdefault.jpg?v=6b1077e8",
       "score": 0
     },
     {
@@ -519,25 +530,14 @@
       "score": 0
     },
     {
-      "id": "ft2LFYHs8Os",
-      "title": "麦ちゃんがライブ配信中！　朝まで　2026年12月5日",
+      "id": "5tyIRabg3hE",
+      "title": "うずまきLIVE配信？　放置？　朝まで？　2026年12月6日",
       "channel": "Kagonekoshiro (Zen Cats)",
       "durationSeconds": 0,
       "bucket": "short",
       "orientation": "landscape",
-      "publishedAt": "2026-11-28T20:56:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/ft2LFYHs8Os/hqdefault.jpg?v=6b0b400d",
-      "score": 0
-    },
-    {
-      "id": "Hms6HHaThqU",
-      "title": "こたつの猫たち がライブ配信中！　2026年12月5日",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 0,
-      "bucket": "short",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-28T20:49:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/Hms6HHaThqU/hqdefault.jpg?v=6b0b3e6b",
+      "publishedAt": "2026-11-28T20:51:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/5tyIRabg3hE/hqdefault.jpg?v=6b0b3ed0",
       "score": 0
     },
     {
@@ -1296,7 +1296,7 @@
       "bucket": "short",
       "orientation": "landscape",
       "publishedAt": "2026-11-17T14:42:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/lSGLULlTZHk/hqdefault.jpg?v=143c",
+      "thumbnail": "https://i.ytimg.com/vi/lSGLULlTZHk/hqdefault.jpg?v=155f",
       "score": 0
     },
     {
@@ -1443,17 +1443,6 @@
       "score": 0
     },
     {
-      "id": "fn98-4GnhT0",
-      "title": "兄ばっかり甘やかしてたら隣で見てた猫がこうなっちゃいました…",
-      "channel": "Mochimaru",
-      "durationSeconds": 90,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-15T11:01:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/fn98-4GnhT0/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "2GQGQZpKuXI",
       "title": "Marmalade Dreams 🧡",
       "channel": "Cole and Marmalade",
@@ -1462,17 +1451,6 @@
       "orientation": "landscape",
       "publishedAt": "2026-11-14T20:35:22Z",
       "thumbnail": "https://i.ytimg.com/vi/2GQGQZpKuXI/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "xR4sPTlapMg",
-      "title": "Tessa the Giraffe Ultrasound",
-      "channel": "The Cincinnati Zoo & Botanical Garden",
-      "durationSeconds": 30,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-11-14T15:08:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/xR4sPTlapMg/hqdefault.jpg",
       "score": 0
     },
     {
@@ -1927,17 +1905,6 @@
       "score": 0
     },
     {
-      "id": "U3Ojs9tYqdU",
-      "title": "Crow shows her cone who is boss! Nov 2nd, 2026",
-      "channel": "TinyKittens HQ",
-      "durationSeconds": 758,
-      "bucket": "long",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-03T22:19:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/U3Ojs9tYqdU/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "0M--gmqS6OU",
       "title": "Pokimane's sees insane scorpion trick for the first time!  #alveus #mayahiga #pokimane",
       "channel": "Alveus Sanctuary",
@@ -2136,17 +2103,6 @@
       "score": 0
     },
     {
-      "id": "IoM11VnDKzk",
-      "title": "Celebrate Dia de Los Muertos on Nov. 1-2",
-      "channel": "Houston Zoo",
-      "durationSeconds": 51,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-10-29T21:28:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/IoM11VnDKzk/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "8zZNR2dlsC4",
       "title": "Cute Orange Tigers Pounce On Cute Orange Pumpkins",
       "channel": "Oregon Zoo",
@@ -2213,17 +2169,6 @@
       "score": 0
     },
     {
-      "id": "zJjOEOePjxQ",
-      "title": "2026-10-26 Micro: The Everything-Is-A-Toy Hog",
-      "channel": "Kitten Academy",
-      "durationSeconds": 855,
-      "bucket": "long",
-      "orientation": "landscape",
-      "publishedAt": "2026-10-27T08:59:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/zJjOEOePjxQ/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "W6TpthWOekM",
       "title": "Fluffy Polar Bear Dives With A Pumpkin, Plays In Ice",
       "channel": "Oregon Zoo",
@@ -2232,17 +2177,6 @@
       "orientation": "landscape",
       "publishedAt": "2026-10-26T16:14:49Z",
       "thumbnail": "https://i.ytimg.com/vi/W6TpthWOekM/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "6MDVi08eJqw",
-      "title": "2026-10-25 Micro: And The Plumbing Apprenticeship Goes To...",
-      "channel": "Kitten Academy",
-      "durationSeconds": 590,
-      "bucket": "long",
-      "orientation": "landscape",
-      "publishedAt": "2026-10-26T09:32:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/6MDVi08eJqw/hqdefault.jpg",
       "score": 0
     },
     {
