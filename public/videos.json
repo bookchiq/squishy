@@ -1,15 +1,202 @@
 {
-  "generatedAt": "2026-12-13T12:01:49.711Z",
+  "generatedAt": "2026-12-14T12:01:43.540Z",
   "videos": [
     {
-      "id": "2hrnIwIL_XU",
-      "title": "【生配信】7年間ありがとうございました🎉",
-      "channel": "Mochimaru",
+      "id": "LPqNaIPM5sA",
+      "title": "伊藤園 W coffee カフェオレ　261214　 #cat #のせ猫#ねこ　 #猫のいる暮らし　 #伊藤園 W coffee カフェオレ #ネコ　 #cute　 #猫",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 21,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-14T11:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/LPqNaIPM5sA/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "Oc8VSpUMpSM",
+      "title": "かごのさばじろうとちゃちゃ　261214",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 143,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-14T07:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/Oc8VSpUMpSM/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "01f_U3_4_Kw",
+      "title": "2026-12-13 Micro: Kittens Inspect New Robot",
+      "channel": "Kitten Academy",
+      "durationSeconds": 169,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-14T06:53:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/01f_U3_4_Kw/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "yowCndxDLVg",
+      "title": "マウントレーニア カフェラッテ クリーミーラテ　261214　 #cat #のせ猫　 #ねこ　 #猫のいる暮らし　 #猫　 #マウントレーニア カフェラッテ クリーミーラテ #cute",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 21,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-14T04:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/yowCndxDLVg/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "AMMQaduHj9Q",
+      "title": "軽トラの荷台で遊ぶさばじろうとちゃちゃ　261214",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 100,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-14T01:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/AMMQaduHj9Q/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "P8FtlsciUJ8",
+      "title": "Tater is starting to feel better today, and we have a matching challenge! 🐾🥰",
+      "channel": "TinyKittens HQ",
+      "durationSeconds": 26,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-14T00:54:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/P8FtlsciUJ8/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "3Cckjsn3YyU",
+      "title": "Tater update via Shelly voiceover: Dec 13th, 2026",
+      "channel": "TinyKittens HQ",
+      "durationSeconds": 966,
+      "bucket": "long",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T23:38:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/3Cckjsn3YyU/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "HnBqoxIYZxI",
+      "title": "たまちゃんがライブ配信中！　朝まで　2026年12月19日",
+      "channel": "Kagonekoshiro (Zen Cats)",
       "durationSeconds": 0,
       "bucket": "short",
       "orientation": "landscape",
-      "publishedAt": "2026-12-13T11:37:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/2hrnIwIL_XU/hqdefault.jpg?v=6b1e841e",
+      "publishedAt": "2026-12-13T22:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/HnBqoxIYZxI/hqdefault.jpg?v=6b1f157b",
+      "score": 0
+    },
+    {
+      "id": "qgUIhX-LZ4M",
+      "title": "大納言しるこ　261214　 #cat #猫 #ねこ　 #猫のいる暮らし　 #のせ猫 #ネコ #cute #大納言しるこ",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 26,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-13T22:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/qgUIhX-LZ4M/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "0vAzaNj32_I",
+      "title": "うずちゃんがライブ配信中！　朝まで　2026年12月18日",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 0,
+      "bucket": "short",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:51:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/0vAzaNj32_I/hqdefault.jpg?v=6b1f055f",
+      "score": 0
+    },
+    {
+      "id": "HJU9v_oqcTY",
+      "title": "うずちゃんがライブ配信中！　朝まで　2026年12月17日",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 0,
+      "bucket": "short",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:50:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/HJU9v_oqcTY/hqdefault.jpg?v=6b1f052b",
+      "score": 0
+    },
+    {
+      "id": "zYbg8msdQbA",
+      "title": "うずまきLIVE配信？　放置？　朝まで？　2026年12月20日",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 0,
+      "bucket": "short",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:47:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/zYbg8msdQbA/hqdefault.jpg?v=6b1f0475",
+      "score": 0
+    },
+    {
+      "id": "vxnhkXUrNpg",
+      "title": "うずまきLIVE配信？　放置？　　2026年12月20日",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 0,
+      "bucket": "short",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:46:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/vxnhkXUrNpg/hqdefault.jpg?v=6b1f0442",
+      "score": 0
+    },
+    {
+      "id": "w8rhYaaoA2A",
+      "title": "こたつの猫たち がライブ配信中！　2026年12月19日",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 0,
+      "bucket": "short",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:46:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/w8rhYaaoA2A/hqdefault.jpg?v=6b1f041a",
+      "score": 0
+    },
+    {
+      "id": "pzX2Y6w9DmI",
+      "title": "こたつの猫たち がライブ配信中！　2026年12月18日",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 0,
+      "bucket": "short",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:45:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/pzX2Y6w9DmI/hqdefault.jpg?v=6b1f03e7",
+      "score": 0
+    },
+    {
+      "id": "Kzj2g1D-POs",
+      "title": "しいたけ　のせ猫　261214",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 162,
+      "bucket": "medium",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T20:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/Kzj2g1D-POs/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "OpzSxxQ72zE",
+      "title": "Ellie the amazing opossum animal ambassador.",
+      "channel": "The Cincinnati Zoo & Botanical Garden",
+      "durationSeconds": 14,
+      "bucket": "short",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-13T14:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/OpzSxxQ72zE/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "id": "bvdS-0f4PIA",
+      "title": "ちょびちろさばじろうちゃちゃころころへ　261213",
+      "channel": "Kagonekoshiro (Zen Cats)",
+      "durationSeconds": 268,
+      "bucket": "long",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T13:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/bvdS-0f4PIA/hqdefault.jpg",
       "score": 0
     },
     {
@@ -68,28 +255,6 @@
       "score": 0
     },
     {
-      "id": "iSXWb7UIoJc",
-      "title": "黄色カリフラワー　261213　 #cat #のせ猫 #ねこ　 #猫のいる暮らし　 #黄色カリフラワー　 #ネコ　 #猫　　 #cute",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 26,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-12T23:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/iSXWb7UIoJc/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "u69uMw8PE4c",
-      "title": "雪どら アーモンド入りチョコ大福＆チョコホイップ　261213　 #cat #のせ猫 #ねこ　 #猫のいる暮らし　 #雪どら 　 #ネコ　 #猫　　 #cute",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 17,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-12T22:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/u69uMw8PE4c/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "9c-XvemjB_Q",
       "title": "Zoo Lights 2026",
       "channel": "Houston Zoo",
@@ -109,17 +274,6 @@
       "orientation": "landscape",
       "publishedAt": "2026-12-12T20:05:49Z",
       "thumbnail": "https://i.ytimg.com/vi/6gyAkYchfCI/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "oamuts8RX8g",
-      "title": "レッドゴールド　りんご　261213　 #cat #のせ猫 #ねこ #猫のいる暮らし #レッドゴールド　 #猫　 #ネコ #cute　 #りんご",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 22,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-12T20:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/oamuts8RX8g/hqdefault.jpg",
       "score": 0
     },
     {
@@ -156,50 +310,6 @@
       "score": 0
     },
     {
-      "id": "g0WI1qxRc9Q",
-      "title": "綾鷹 濃い緑茶　261212　 #cat #猫 #ねこ　 #猫のいる暮らし　 #のせ猫　 #ネコ　 #cute　 #綾鷹 濃い緑茶",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 21,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-12T11:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/g0WI1qxRc9Q/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "WAKgnBZGar4",
-      "title": "あさ開の箱と猫たち　Box and a Cat　261212",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 372,
-      "bucket": "long",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-12T07:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/WAKgnBZGar4/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "UBq-6nCLAeo",
-      "title": "ハーベスト・和栗　261212　 #cat #のせ猫 #ねこ　 #猫のいる暮らし　 #猫　 #ネコ　　 #cute　 #ハーベスト・和栗",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 21,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-12T04:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/UBq-6nCLAeo/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "ahxE2Nus6DQ",
-      "title": "ちゃちゃとさばじろう散歩　261212",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 230,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-12T01:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/ahxE2Nus6DQ/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "bAf02AMhYtQ",
       "title": "Friday For Wildlife - Tino & Houston Zoo Giraffes",
       "channel": "Houston Zoo",
@@ -211,17 +321,6 @@
       "score": 0
     },
     {
-      "id": "rsaC0IeU5No",
-      "title": "大きなツインシュー　生キャラメルクリーム＆ホイップ　261212　 #cat #ねこ #猫のいる暮らし #ネコムート #猫　 #ネコ #cute #大きなツインシュー",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 14,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-12-11T22:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/rsaC0IeU5No/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "ZNw6t4qq4f4",
       "title": "Friday for Wildlife - Tino",
       "channel": "Houston Zoo",
@@ -230,17 +329,6 @@
       "orientation": "portrait",
       "publishedAt": "2026-12-11T21:43:09Z",
       "thumbnail": "https://i.ytimg.com/vi/ZNw6t4qq4f4/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "LsGgLTu-FsE",
-      "title": "甘柿　のせ猫　261212",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 306,
-      "bucket": "long",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-11T20:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/LsGgLTu-FsE/hqdefault.jpg",
       "score": 0
     },
     {
@@ -549,17 +637,6 @@
       "orientation": "portrait",
       "publishedAt": "2026-12-08T10:49:25Z",
       "thumbnail": "https://i.ytimg.com/vi/SwA1-R3kB7w/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "d5kPfDnzR88",
-      "title": "うずまきLIVE配信？　放置？　朝まで？　2026年12月13日",
-      "channel": "Kagonekoshiro (Zen Cats)",
-      "durationSeconds": 0,
-      "bucket": "short",
-      "orientation": "landscape",
-      "publishedAt": "2026-12-07T20:13:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/d5kPfDnzR88/hqdefault.jpg?v=6b171378",
       "score": 0
     },
     {
@@ -1641,17 +1718,6 @@
       "score": 0
     },
     {
-      "id": "LuoePXiAvOw",
-      "title": "Kitten tunnel traffic jam! Nov 17th, 2026",
-      "channel": "TinyKittens HQ",
-      "durationSeconds": 10,
-      "bucket": "short",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-18T02:47:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/LuoePXiAvOw/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "s4HwaP-YDl4",
       "title": "Tessa's Calf is Here! Our Vet Tells You Everything You Need to Know",
       "channel": "The Cincinnati Zoo & Botanical Garden",
@@ -1674,17 +1740,6 @@
       "score": 0
     },
     {
-      "id": "jQyMF2PUncM",
-      "title": "Tessa the giraffe had her baby right before midnight on November 16! Mom & baby are doing well!",
-      "channel": "The Cincinnati Zoo & Botanical Garden",
-      "durationSeconds": 23,
-      "bucket": "short",
-      "orientation": "portrait",
-      "publishedAt": "2026-11-17T15:01:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/jQyMF2PUncM/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "id": "lSGLULlTZHk",
       "title": "Kitten Academy Live Stream",
       "channel": "Kitten Academy",
@@ -1692,7 +1747,7 @@
       "bucket": "short",
       "orientation": "landscape",
       "publishedAt": "2026-11-17T14:42:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/lSGLULlTZHk/hqdefault.jpg?v=1d44",
+      "thumbnail": "https://i.ytimg.com/vi/lSGLULlTZHk/hqdefault.jpg?v=1e65",
       "score": 0
     },
     {
@@ -1704,17 +1759,6 @@
       "orientation": "landscape",
       "publishedAt": "2026-11-17T14:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/f84SR7OG2bU/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "rFyTo_SzXHQ",
-      "title": "Rosetta says no pawparazzi! Nov 15th, 2026",
-      "channel": "TinyKittens HQ",
-      "durationSeconds": 8,
-      "bucket": "short",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-16T22:22:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/rFyTo_SzXHQ/hqdefault.jpg",
       "score": 0
     },
     {
@@ -1748,17 +1792,6 @@
       "orientation": "portrait",
       "publishedAt": "2026-11-16T14:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/j6kA0_q9Zp8/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "yiFcFMSN960",
-      "title": "Tater's zoomies while waiting for Uncle Rich Nov 14th, 2026",
-      "channel": "TinyKittens HQ",
-      "durationSeconds": 227,
-      "bucket": "medium",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-15T18:53:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/yiFcFMSN960/hqdefault.jpg",
       "score": 0
     },
     {
@@ -2210,17 +2243,6 @@
       "orientation": "landscape",
       "publishedAt": "2026-11-02T03:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/Fy3ccVGFMfE/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "id": "JEHSNOEsV7w",
-      "title": "2026-10-31 Micro: Spooked Stray, Surgery Updates & More",
-      "channel": "Kitten Academy",
-      "durationSeconds": 641,
-      "bucket": "long",
-      "orientation": "landscape",
-      "publishedAt": "2026-11-01T10:13:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/JEHSNOEsV7w/hqdefault.jpg",
       "score": 0
     },
     {
